@@ -1,7 +1,7 @@
-# Streak Life — marketing site
+# Streakwell — marketing site
 
-Public landing site for **Streak Life**, served at
-**https://teamv02.com/streaklife/**.
+Public landing site for **Streakwell**, served at
+**https://teamv02.com/streakwell/**.
 
 ## Files
 
@@ -18,7 +18,7 @@ Public landing site for **Streak Life**, served at
 
 Push to `main`. GitHub Pages serves the repo root. This is a project site under
 the `tv-jasonvagner.github.io` user site, so it inherits the `teamv02.com`
-custom domain and is reachable at `/streaklife/`.
+custom domain and is reachable at `/streakwell/`.
 
 ## Before App Store submission
 
